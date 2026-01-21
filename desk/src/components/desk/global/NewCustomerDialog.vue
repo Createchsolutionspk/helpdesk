@@ -6,7 +6,7 @@
           <div class="space-y-1">
             <Input
               v-model="customer"
-              label="Customer Name"
+              label="Customer Name Change"
               type="text"
               placeholder="Tesla Inc."
             />
